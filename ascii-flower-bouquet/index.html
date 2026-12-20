@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b090d">
+    <meta name="description" content="Một bó hoa ASCII 3D và vài lời chúc dịu dàng dành cho bạn.">
+    <title>Bó hoa dành tặng bạn</title>
+    <link rel="stylesheet" href="./bouquet.css">
+    <script src="./bouquet.js" type="module"></script>
+  </head>
+  <body>
+    <main class="gift">
+      <header class="dedication">
+        <span aria-hidden="true">✦</span>
+        <h1 id="dedication">Dành tặng bạn</h1>
+        <span aria-hidden="true">✦</span>
+      </header>
+      <div class="scene">
+        <canvas id="bouquet" role="img" aria-label="Bó hoa 3D nhiều màu, vẽ bằng các ký tự ASCII"></canvas>
+        <p id="loading" class="loading" role="status">Đang mở bó hoa…</p>
+      </div>
+      <footer class="dedication-footer">
+        <p id="message" class="message" aria-hidden="true">Một bó hoa nhỏ dành cho một người thật đặc biệt.</p>
+        <p id="announcement" class="visually-hidden" aria-live="polite">Một bó hoa nhỏ dành cho một người thật đặc biệt.</p>
+        <div class="controls">
+          <button id="toggle" type="button" aria-keyshortcuts="Space" disabled>Tạm dừng</button>
+          <button id="next" type="button" aria-keyshortcuts="N" disabled>Lời chúc tiếp</button>
+        </div>
+        <noscript>Bật JavaScript để xem bó hoa chuyển động.</noscript>
+      </footer>
+    </main>
+  </body>
+</html>
